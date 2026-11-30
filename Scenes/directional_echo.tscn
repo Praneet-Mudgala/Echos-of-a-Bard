@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cpn1evwlynsdx"]
+
+[ext_resource type="Script" uid="uid://b7p04uvopj7ee" path="res://Scenes/directional_echo.gd" id="1_6ar4j"]
+
+[sub_resource type="Gradient" id="Gradient_mm1cq"]
+colors = PackedColorArray(0.84410256, 0.9268187, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_162sr"]
+gradient = SubResource("Gradient_mm1cq")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[node name="Directional Echo" type="Node2D" unique_id=490020156]
+script = ExtResource("1_6ar4j")
+
+[node name="EchoRay" type="RayCast2D" parent="." unique_id=841446930]
+target_position = Vector2(20, 0)
+
+[node name="EchoLight" type="PointLight2D" parent="." unique_id=325083612]
+energy = 0.2
+texture = SubResource("GradientTexture2D_162sr")

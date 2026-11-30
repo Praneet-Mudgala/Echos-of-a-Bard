@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://tvepsihythcs"]
+
+[ext_resource type="Script" uid="uid://cde20l0ati218" path="res://doorway.gd" id="1_2e2n4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8wotf"]
+size = Vector2(32, 32)
+
+[sub_resource type="Gradient" id="Gradient_enij7"]
+colors = PackedColorArray(0.8159634, 0.89700663, 0.98536235, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_2e2n4"]
+gradient = SubResource("Gradient_enij7")
+fill = 1
+fill_from = Vector2(0.4976526, 0.4741784)
+
+[node name="Doorway" type="Area2D" unique_id=1130214744]
+collision_layer = 0
+script = ExtResource("1_2e2n4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=90803027]
+shape = SubResource("RectangleShape2D_8wotf")
+
+[node name="DoorLight" type="PointLight2D" parent="." unique_id=113094577]
+texture = SubResource("GradientTexture2D_2e2n4")
+texture_scale = 0.7

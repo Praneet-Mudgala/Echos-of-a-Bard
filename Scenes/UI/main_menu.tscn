@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://dtgosjpeq64of"]
+
+[ext_resource type="Script" uid="uid://6v36knwk47o2" path="res://Scenes/UI/main_menu.gd" id="1_5wsvm"]
+
+[node name="MainMenu" type="Control" unique_id=1007279266]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5wsvm")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1907616023]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.32325083, 0.6219385, 0.8833994, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=726748849]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1746847365]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer" unique_id=502857600]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 32
+text = "ECHOES OF A BARD"
+
+[node name="PlayButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1648902282]
+layout_mode = 2
+text = "PLAY"
+
+[node name="ControlsButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=516840297]
+layout_mode = 2
+text = "CONTROLS"

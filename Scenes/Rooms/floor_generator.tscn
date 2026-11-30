@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bct53umpm6qdv"]
+
+[ext_resource type="Script" uid="uid://di4lmyodymecm" path="res://floor_generator.gd" id="1_fy10c"]
+
+[node name="FloorGenerator" type="Node2D" unique_id=226520838]
+script = ExtResource("1_fy10c")
+
+[node name="DungeonDarkness" type="CanvasModulate" parent="." unique_id=2110505819]
+color = Color(0, 0, 0, 0.7372549)

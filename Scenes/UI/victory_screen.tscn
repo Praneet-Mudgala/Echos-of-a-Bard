@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://yfjnqbf0rwh4"]
+
+[ext_resource type="Script" uid="uid://cjlxk5ty4llb6" path="res://Scenes/UI/victory_screen.gd" id="1_wb3u5"]
+
+[node name="VictoryScreen" type="Control" unique_id=816192446]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wb3u5")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1992417103]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.40456998, 0.67728204, 0.91843367, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=39499174]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=917704068]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer" unique_id=612695377]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 32
+text = "DUNGEON FLOOR CLEARED"
+
+[node name="Label2" type="Label" parent="CenterContainer/VBoxContainer" unique_id=967349575]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 25
+text = "That's all so far!
+Thanks for playing!"
+
+[node name="MenuButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1862643402]
+layout_mode = 2
+text = "MENU
+"

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://d08okdmugw4e3"]
+
+[ext_resource type="Script" uid="uid://df4fspu42qboc" path="res://Scenes/echo_light_stamp.gd" id="1_djnyg"]
+
+[sub_resource type="Gradient" id="Gradient_mm1cq"]
+colors = PackedColorArray(0.84410256, 0.9268187, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_t4s2t"]
+gradient = SubResource("Gradient_mm1cq")
+width = 256
+height = 256
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[node name="EchoLightStamp" type="Node2D" unique_id=439882155]
+script = ExtResource("1_djnyg")
+
+[node name="StampLight" type="PointLight2D" parent="." unique_id=520067636]
+energy = 0.2
+texture = SubResource("GradientTexture2D_t4s2t")

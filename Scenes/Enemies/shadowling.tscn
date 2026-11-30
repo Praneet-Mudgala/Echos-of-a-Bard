@@ -1,0 +1,115 @@
+[gd_scene format=3 uid="uid://cafyykun5b58s"]
+
+[ext_resource type="Script" uid="uid://bosujcs4a6dl3" path="res://Scenes/Enemies/shadowling.gd" id="1_4n8qw"]
+[ext_resource type="Texture2D" uid="uid://vsbq12l5g5id" path="res://Assets/Sprites/shadowling attack1.png" id="2_yt8wt"]
+[ext_resource type="Texture2D" uid="uid://b4vb50ual23m" path="res://Assets/Sprites/shadowling attack2.png" id="3_smlri"]
+[ext_resource type="Texture2D" uid="uid://lommgmtqavyu" path="res://Assets/Sprites/shadowling damage1.png" id="4_0r3j2"]
+[ext_resource type="Texture2D" uid="uid://qsq5yg2dbida" path="res://Assets/Sprites/shadowling damage2.png" id="5_53sik"]
+[ext_resource type="Texture2D" uid="uid://cjrl6w5hkdkc8" path="res://Assets/Sprites/shadowling walk1.png" id="6_4sisq"]
+[ext_resource type="Texture2D" uid="uid://djg50g2pxrqk7" path="res://Assets/Sprites/shadowling walk2.png" id="7_xphve"]
+[ext_resource type="Texture2D" uid="uid://b16axmrpv1ey0" path="res://Assets/Sprites/shadowling walk3.png" id="8_46e2x"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8wotf"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_yt8wt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_smlri")
+}],
+"loop": 0,
+"name": &"Attack",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_0r3j2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_53sik")
+}],
+"loop": 0,
+"name": &"Damage",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_4sisq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_xphve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_46e2x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_xphve")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_es88t"]
+radius = 15.0
+height = 38.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_f1go3"]
+radius = 130.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8wotf"]
+bg_color = Color(0.23970887, 0.23970893, 0.23970881, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hwggs"]
+bg_color = Color(0.6924437, 0.1234628, 0.13694465, 1)
+
+[sub_resource type="Gradient" id="Gradient_hwggs"]
+offsets = PackedFloat32Array(0.17817372, 0.5991091, 1)
+colors = PackedColorArray(0.67058825, 0.38431373, 0.8784314, 0.5803922, 1, 0.1254902, 0.1254902, 0.3254902, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_4n8qw"]
+gradient = SubResource("Gradient_hwggs")
+fill = 1
+fill_from = Vector2(0.4976526, 0.4741784)
+
+[node name="Shadowling" type="CharacterBody2D" unique_id=2040690262 groups=["enemies"]]
+script = ExtResource("1_4n8qw")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2071868268]
+sprite_frames = SubResource("SpriteFrames_8wotf")
+animation = &"Idle"
+autoplay = "Idle"
+frame = 1
+frame_progress = 0.717223
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1464607920]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_es88t")
+
+[node name="DetectionArea" type="Area2D" parent="." unique_id=1141492523]
+visible = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea" unique_id=400521432]
+shape = SubResource("CircleShape2D_f1go3")
+
+[node name="HealthBar" type="ProgressBar" parent="." unique_id=1768396304]
+offset_left = -9.0
+offset_top = -15.0
+offset_right = 9.0
+offset_bottom = -12.0
+theme_override_styles/background = SubResource("StyleBoxFlat_8wotf")
+theme_override_styles/fill = SubResource("StyleBoxFlat_hwggs")
+max_value = 2.0
+value = 2.0
+show_percentage = false
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=620710410]
+path_desired_distance = 4.0
+target_desired_distance = 8.0
+radius = 8.0
+
+[node name="DetectingGlow" type="PointLight2D" parent="." unique_id=1449732631]
+position = Vector2(-2, 0)
+texture = SubResource("GradientTexture2D_4n8qw")
+texture_scale = 0.7

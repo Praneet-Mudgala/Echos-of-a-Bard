@@ -1,0 +1,62 @@
+[gd_resource type="TileSet" format=3 uid="uid://c70ekwv0qyhmh"]
+
+[ext_resource type="Texture2D" uid="uid://coj748l61p256" path="res://Assets/Sprites/dungeon tileset.png" id="1_op62o"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t4v37"]
+texture = ExtResource("1_op62o")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+15:0/0 = 0
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-5.1727962, -8, 4.994424, -8, 4.994424, 8, -5.291712, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-5.1727962, -8, 4.994424, -8, 4.994424, 8, -5.291712, 8)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -4.8160515, 8, -4.994424, 8, 4.8160515, -8, 4.8755093)
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -4.8160515, 8, -4.994424, 8, 4.8160515, -8, 4.8755093)
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(4.5187635, -8, 5.1727953, -4.8755093, 8, -4.994424, 8, 4.8160515, -0.35674477, 4.5187645, -3.3890734, 2.4972115, -4.934967, 0.23783016, -5.0538816, -8)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(4.5187635, -8, 4.7565947, 0, 2.7944994, 2.1404667, -0.35674477, 4.5187645, -8.680784, 4.697138, -8, -4.994424, -5.1727962, -4.8755093, -5.0538816, -8)
+6:1/0 = 0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -4.934966, 8, 4.994425, 4.7565947, 5.0538807, 4.697137, 8, -4.8755093, 8, -4.934967, -0.594574, -3.5674458, -3.4485302, -0.53511715, -4.8160515)
+7:1/0 = 0
+7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(4.637679, 8, -4.8755093, 8, -5.470084, 5.3511696, -8, 4.340393, -8, -4.697137, 0.6540308, -4.994424, 3.0323286, -3.210701, 4.8755083, -1.0107765)
+8:1/0 = 0
+8:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(6.0052004, 6.718689, -5.291712, 6.8376045, -6.8970623, 5.1133385, -4.7565947, 2.2593822, -3.6863613, -5.529541, 3.4485312, -2.8539562, 4.4593077, 2.616127, 6.778146, 4.8755093)
+9:1/0 = 0
+9:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(6.0052004, 6.718689, -5.291712, 6.8376045, -6.8970623, 5.1133385, -4.7565947, 2.2593822, -3.6863613, -5.529541, -0.05945778, -3.3890734, 2.616126, -5.826828, 3.6863604, -5.0538816, 4.4593077, 2.616127, 6.778146, 4.8755093)
+10:1/0 = 0
+10:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:1/0 = 0
+11:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(5.1133394, -1.5458927, 5.6484556, 5.6484566, -5.6484556, 5.9457436, -5.529541, -0.89186096, -0.17837238, -6.2430296)
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(6.8970613, -6.5403166, 6.8970613, 6.124115, 4.162019, 6.4808598, 4.697137, -6.4808598)
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4.39985, -6.659232, -4.5187645, 6.95652, -7.1943493, 6.659233, -7.015977, -6.3024874)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(5.1133394, -1.5458927, 5.6484556, 5.6484566, -5.6484556, 5.9457436, -5.529541, -0.89186096, -0.17837238, -6.2430296)
+4:2/0 = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(6.8970613, -6.5403166, 6.8970613, 6.124115, 4.162019, 6.4808598, 4.697137, -6.4808598)
+5:2/0 = 0
+5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4.39985, -6.659232, -4.5187645, 6.95652, -7.1943493, 6.659233, -7.015977, -6.3024874)
+
+[resource]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_t4v37")
